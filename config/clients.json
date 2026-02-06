@@ -1,0 +1,11 @@
+{
+  "clients": [
+    {
+      "token": "demo-token-acme",
+      "name": "Acme Corp",
+      "email": "contact@acme.com",
+      "repo": "jak-peirce/acme-website",
+      "active": true
+    }
+  ]
+}
